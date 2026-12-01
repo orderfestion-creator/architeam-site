@@ -170,7 +170,7 @@ RU
 EN
 1. **house design cost in Montenegro** → /en/house-plans-montenegro/, /en/prices/ · done 2026-11-03 /en/blog/house-design-cost-montenegro/
 2. **building permit in Montenegro for foreigners** → /en/building-permit-montenegro/ · done 2026-11-17 /en/blog/building-permit-montenegro-for-foreigners/
-3. **legalisation of a house in Montenegro** → /en/legalisation-montenegro/ · todo
+3. **legalisation of a house in Montenegro** → /en/legalisation-montenegro/ · done 2026-12-01 /en/blog/legalisation-of-a-house-in-montenegro/
 4. **buying land in Montenegro: what to check before you build** → /en/building-permit-montenegro/ · todo
 5. **villa with a pool in Montenegro: design process** → /en/villa-design-montenegro/ · todo
 6. **idejno rješenje vs glavni projekat explained** → /en/main-design-glavni-projekat/ · todo
