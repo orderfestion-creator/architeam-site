@@ -89,7 +89,7 @@ Format: **primary** — secondary → main service page · status
 12. **snimak postojećeg stanja** angle: when you need it (sale, adaptation, legalisation, upis) — crteži postojećeg stanja, projekat postojećeg stanja, nacrt postojećeg objekta, dokumentacija za upis objekta → /elaborat-postojeceg-stanja/ · done 2026-11-28 /blog/snimak-postojeceg-stanja/
 
 ### Wave 2 — house & villa design in depth
-13. **projekat prizemne kuće** — projekat male kuće, projekat vikendice → /projekat-kuce/ · todo
+13. **projekat prizemne kuće** — projekat male kuće, projekat vikendice → /projekat-kuce/ · done 2026-12-03 /blog/projekat-prizemne-kuce/
 14. **projekat spratne kuće** — projekat dvospratne kuće → /projekat-kuce/ · todo
 15. **projekat kuće sa garažom** → /projekat-kuce/ · todo
 16. **projekat kuće 100 m2** — projekat kuće 150 m2 (what fits, how area is counted; no invented costs) → /projekat-kuce/ · todo
