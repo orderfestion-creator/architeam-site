@@ -25,3 +25,4 @@ The number of rows decides the next language (pattern ME, ME, RU, ME, ME, EN —
 | 18 | 2026-12-01 | EN | /en/blog/legalisation-of-a-house-in-montenegro/ | legalisation of a house in Montenegro | live |
 | 19 | 2026-12-03 | ME | /blog/projekat-prizemne-kuce/ | projekat prizemne kuće | live |
 | 20 | 2026-12-05 | ME | /blog/projekat-spratne-kuce/ | projekat spratne kuće | live |
+| 21 | 2026-12-08 | RU | /ru/blog/chto-proverit-pered-pokupkoj-uchastka-v-chernogorii/ | что проверить перед покупкой участка в Черногории | not live |
