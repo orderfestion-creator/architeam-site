@@ -26,3 +26,4 @@ The number of rows decides the next language (pattern ME, ME, RU, ME, ME, EN —
 | 19 | 2026-12-03 | ME | /blog/projekat-prizemne-kuce/ | projekat prizemne kuće | live |
 | 20 | 2026-12-05 | ME | /blog/projekat-spratne-kuce/ | projekat spratne kuće | live |
 | 21 | 2026-12-08 | RU | /ru/blog/chto-proverit-pered-pokupkoj-uchastka-v-chernogorii/ | что проверить перед покупкой участка в Черногории | live |
+| 22 | 2026-12-10 | ME | /blog/projekat-kuce-sa-garazom/ | projekat kuće sa garažom | not live |
