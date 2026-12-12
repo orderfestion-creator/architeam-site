@@ -92,7 +92,7 @@ Format: **primary** — secondary → main service page · status
 13. **projekat prizemne kuće** — projekat male kuće, projekat vikendice → /projekat-kuce/ · done 2026-12-03 /blog/projekat-prizemne-kuce/
 14. **projekat spratne kuće** — projekat dvospratne kuće → /projekat-kuce/ · done 2026-12-05 /blog/projekat-spratne-kuce/
 15. **projekat kuće sa garažom** → /projekat-kuce/ · done 2026-12-10 /blog/projekat-kuce-sa-garazom/
-16. **projekat kuće 100 m2** — projekat kuće 150 m2 (what fits, how area is counted; no invented costs) → /projekat-kuce/ · todo
+16. **projekat kuće 100 m2** — projekat kuće 150 m2 (what fits, how area is counted; no invented costs) → /projekat-kuce/ · done 2026-12-12 /blog/projekat-kuce-100-m2/
 17. **projekat kuće 200 m2** — projekat kuće 300 m2 → /projekat-kuce/ · todo
 18. **projekat moderne kuće** — savremena arhitektura, arhitektonska rješenja → /projekat-kuce/ · todo
 19. **individualni projekat kuće** — projektovanje po mjeri, tipski projekat vs individualni → /projekat-kuce/ · todo
