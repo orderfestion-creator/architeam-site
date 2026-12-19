@@ -30,3 +30,4 @@ The number of rows decides the next language (pattern ME, ME, RU, ME, ME, EN —
 | 23 | 2026-12-12 | ME | /blog/projekat-kuce-100-m2/ | projekat kuće 100 m2 | live |
 | 24 | 2026-12-15 | EN | /en/blog/buying-land-in-montenegro-what-to-check/ | buying land in Montenegro | live |
 | 25 | 2026-12-17 | ME | /blog/projekat-kuce-200-m2/ | projekat kuće 200 m2 | live |
+| 26 | 2026-12-19 | ME | /blog/projekat-moderne-kuce/ | projekat moderne kuće | not live |
