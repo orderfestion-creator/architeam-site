@@ -160,7 +160,7 @@ RU
 2. **разрешение на строительство в Черногории для иностранца** → /ru/razreshenie-na-stroitelstvo-chernogoriya/ · done 2026-11-10 /ru/blog/razreshenie-na-stroitelstvo-v-chernogorii-dlya-inostrantsa/
 3. **легализация дома в Черногории** → /ru/legalizaciya-doma-chernogoriya/ · done 2026-11-23 /ru/blog/legalizaciya-doma-v-chernogorii/
 4. **что проверить перед покупкой участка в Черногории** (UTU, план, индексы) → /ru/razreshenie-na-stroitelstvo-chernogoriya/ · done 2026-12-08 /ru/blog/chto-proverit-pered-pokupkoj-uchastka-v-chernogorii/
-5. **проект виллы с бассейном в Черногории** → /ru/proekt-villy-chernogoriya/ · todo
+5. **проект виллы с бассейном в Черногории** → /ru/proekt-villy-chernogoriya/ · done 2026-12-22 /ru/blog/proekt-villy-s-bassejnom-v-chernogorii/
 6. **idejno rješenje и glavni projekat: что это и чем отличаются** → /ru/osnovnoj-proekt-glavni-projekat/ · todo
 7. **дом на склоне в Черногории: проект и подпорные стены** → /ru/proekt-podpornoj-steny/ · todo
 8. **надстройка этажа в Черногории** → /ru/rekonstrukciya-nadstrojka/ · todo
