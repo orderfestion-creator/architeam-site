@@ -32,3 +32,5 @@ The number of rows decides the next language (pattern ME, ME, RU, ME, ME, EN —
 | 25 | 2026-12-17 | ME | /blog/projekat-kuce-200-m2/ | projekat kuće 200 m2 | live |
 | 26 | 2026-12-19 | ME | /blog/projekat-moderne-kuce/ | projekat moderne kuće | live |
 | 27 | 2026-12-22 | RU | /ru/blog/proekt-villy-s-bassejnom-v-chernogorii/ | проект виллы с бассейном в Черногории | live |
+| 28 | 2026-12-24 | ME | /blog/individualni-projekat-kuce/ | individualni projekat kuće | live |
+| 29 | 2026-12-24 | ME | /blog/projekat-kuce-na-placu/ | projekat kuće na placu | live |

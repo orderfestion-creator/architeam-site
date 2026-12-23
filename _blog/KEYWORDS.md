@@ -95,8 +95,8 @@ Format: **primary** — secondary → main service page · status
 16. **projekat kuće 100 m2** — projekat kuće 150 m2 (what fits, how area is counted; no invented costs) → /projekat-kuce/ · done 2026-12-12 /blog/projekat-kuce-100-m2/
 17. **projekat kuće 200 m2** — projekat kuće 300 m2 → /projekat-kuce/ · done 2026-12-17 /blog/projekat-kuce-200-m2/
 18. **projekat moderne kuće** — savremena arhitektura, arhitektonska rješenja → /projekat-kuce/ · done 2026-12-19 /blog/projekat-moderne-kuce/
-19. **individualni projekat kuće** — projektovanje po mjeri, tipski projekat vs individualni → /projekat-kuce/ · todo
-20. **projekat kuće na placu** angle: checking the plot and UTU before buying — arhitekta za projektovanje kuće → /dozvola-za-gradnju-crna-gora/ · todo
+19. **individualni projekat kuće** — projektovanje po mjeri, tipski projekat vs individualni → /projekat-kuce/ · done 2026-12-24 /blog/individualni-projekat-kuce/
+20. **projekat kuće na placu** angle: checking the plot and UTU before buying — arhitekta za projektovanje kuće → /dozvola-za-gradnju-crna-gora/ · done 2026-12-24 /blog/projekat-kuce-na-placu/
 21. **idejno rješenje vile** — glavni projekat vile → /projekat-vile/ · todo
 22. **arhitektonski studio za investitore** angle: apartments for sale/rent — projektovanje stambeno poslovnih objekata, projekat stambeno poslovne zgrade → /projekat-apartmanske-zgrade/ · todo
 23. **3D vizualizacija kuće** — 3D render kuće, 3D render vile, arhitektonska vizualizacija, vizualizacija eksterijera → /arhitektonsko-projektovanje/ · todo
