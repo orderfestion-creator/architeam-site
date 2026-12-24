@@ -172,7 +172,7 @@ EN
 2. **building permit in Montenegro for foreigners** → /en/building-permit-montenegro/ · done 2026-11-17 /en/blog/building-permit-montenegro-for-foreigners/
 3. **legalisation of a house in Montenegro** → /en/legalisation-montenegro/ · done 2026-12-01 /en/blog/legalisation-of-a-house-in-montenegro/
 4. **buying land in Montenegro: what to check before you build** → /en/building-permit-montenegro/ · done 2026-12-15 /en/blog/buying-land-in-montenegro-what-to-check/
-5. **villa with a pool in Montenegro: design process** → /en/villa-design-montenegro/ · todo
+5. **villa with a pool in Montenegro: design process** → /en/villa-design-montenegro/ · done 2026-12-24 /en/blog/villa-with-pool-in-montenegro-design-process/
 6. **idejno rješenje vs glavni projekat explained** → /en/main-design-glavni-projekat/ · todo
 7. **building on a sloping plot in Montenegro** → /en/retaining-wall-design/ · todo
 8. **adding a floor to a house in Montenegro** → /en/renovation-extension/ · todo
