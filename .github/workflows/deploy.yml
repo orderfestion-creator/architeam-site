@@ -54,3 +54,8 @@ jobs:
             _blog/**
             README.md
             send.php
+
+      # Tell Yandex and Bing which pages changed (IndexNow). Never fails the deploy.
+      - name: Notify search engines (IndexNow)
+        continue-on-error: true
+        run: python3 .github/indexnow.py
