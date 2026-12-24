@@ -34,4 +34,4 @@ The number of rows decides the next language (pattern ME, ME, RU, ME, ME, EN —
 | 27 | 2026-12-22 | RU | /ru/blog/proekt-villy-s-bassejnom-v-chernogorii/ | проект виллы с бассейном в Черногории | live |
 | 28 | 2026-12-24 | ME | /blog/individualni-projekat-kuce/ | individualni projekat kuće | live |
 | 29 | 2026-12-24 | ME | /blog/projekat-kuce-na-placu/ | projekat kuće na placu | live |
-| 30 | 2026-12-24 | EN | /en/blog/villa-with-pool-in-montenegro-design-process/ | villa with a pool in Montenegro | not live |
+| 30 | 2026-12-24 | EN | /en/blog/villa-with-pool-in-montenegro-design-process/ | villa with a pool in Montenegro | live |
