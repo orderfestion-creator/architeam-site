@@ -35,3 +35,6 @@ The number of rows decides the next language (pattern ME, ME, RU, ME, ME, EN —
 | 28 | 2026-12-24 | ME | /blog/individualni-projekat-kuce/ | individualni projekat kuće | live |
 | 29 | 2026-12-24 | ME | /blog/projekat-kuce-na-placu/ | projekat kuće na placu | live |
 | 30 | 2026-12-24 | EN | /en/blog/villa-with-pool-in-montenegro-design-process/ | villa with a pool in Montenegro | live |
+| 31 | 2026-12-24 | ME | /blog/dozvola-za-garazu-bazen-ogradu/ | dozvola za garažu i bazen | live |
+| 32 | 2026-12-24 | ME | /blog/greske-pri-gradnji-kuce/ | greške pri gradnji kuće | live |
+| 33 | 2026-12-24 | RU | /ru/blog/dom-u-morya-v-chernogorii/ | дом у моря в Черногории | live |
