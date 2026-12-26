@@ -38,4 +38,4 @@ The number of rows decides the next language (pattern ME, ME, RU, ME, ME, EN —
 | 31 | 2026-12-24 | ME | /blog/dozvola-za-garazu-bazen-ogradu/ | dozvola za garažu i bazen | live |
 | 32 | 2026-12-24 | ME | /blog/greske-pri-gradnji-kuce/ | greške pri gradnji kuće | live |
 | 33 | 2026-12-24 | RU | /ru/blog/dom-u-morya-v-chernogorii/ | дом у моря в Черногории | live |
-| 34 | 2026-12-26 | ME | /blog/idejno-rjesenje-vile/ | idejno rješenje vile | not live |
+| 34 | 2026-12-26 | ME | /blog/idejno-rjesenje-vile/ | idejno rješenje vile | live |
